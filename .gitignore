@@ -1,0 +1,36 @@
+# dependencies
+node_modules/
+backend/node_modules/
+mobile/node_modules/
+
+# environments and secrets
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# uploaded assets
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# expo
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/expo-env.d.ts
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.metro-health-check*
+
+# OS files
+.DS_Store
+Thumbs.db
+*.pem
+
+# generated native folders
+mobile/ios/
+mobile/android/
+mobile/*.tsbuildinfo
